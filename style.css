@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  color: white;
+  font-family: monospace;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Hide camera feed */
+#video, #canvas {
+  display: none;
+}
+
+/* Center UI */
+#ui {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Eyes icon */
+#eyes {
+  font-size: 64px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+#eyes.distracted {
+  opacity: 0.2;
+}
+
+/* Big pixel timer */
+#timer {
+  font-size: 42px;
+  letter-spacing: 4px;
+}
